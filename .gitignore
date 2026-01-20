@@ -1,0 +1,25 @@
+# SBT
+target/
+project/target/
+project/project/
+.bloop/
+.metals/
+.bsp/
+
+# IDE
+.idea/
+*.iml
+.vscode/
+*.swp
+*.swo
+*~
+
+# Environment
+.env
+
+# Logs
+*.log
+
+# OS
+.DS_Store
+Thumbs.db
